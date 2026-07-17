@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            height: 100vh;
+            justify-content : center;
+            background-color: lightblue;
+            box-sizing: border-box;
+            display: flex;
+        }
+        .control{
+            margin: 15px;
+            text-align: center;
+        }
+        button{
+            padding: 10px;
+            font-size: 16px;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        button:hover{
+            background-color: red;
+        }
+        canvas{
+            border: 3px solid rgb(49, 48, 48);
+            background-color: rgb(246, 246, 240);
+            border-radius: 8px;
+            cursor: crosshair;
+            transition: background-color 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <div id="control">
+        <button id="clearBtn">Clear Board</button>
+        <p><strong>Tip:</strong> Right click to change the brush color | Double click to change bg color</p>
+
+        <canvas id="paintCanvas" width="800" height="500"></canvas>
+    </div>
+    <script src="drawing.js"></script>
+</body>
+</html>
